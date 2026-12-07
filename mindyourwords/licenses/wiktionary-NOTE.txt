@@ -1,0 +1,13 @@
+Turkish Wiktionary (Vikisözlük)
+
+The Turkish word list of Lexcalibur was checked against the Turkish edition of
+Wiktionary: it was used to confirm that words exist in standard Turkish, to find
+missing everyday derived words (for example -lık, -cı, -lı/-sız words and
+passive or causative verbs), and to drop misspellings and obsolete forms. Every
+word was then chosen and given its level by our own review.
+
+Source: Wiktionary contributors, Turkish Wiktionary (tr.wiktionary.org), machine-read
+by wiktextract and published by kaikki.org (data downloaded 5 December 2026).
+
+Wiktionary text is available under the Creative Commons Attribution-ShareAlike 4.0
+International License (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/

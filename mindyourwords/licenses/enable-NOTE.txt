@@ -1,0 +1,8 @@
+ENABLE (Enhanced North American Benchmark LExicon) word list
+
+The master word list of ENABLE was placed in the public domain by its authors.
+No fee or registration is required for its use.
+
+Mind Your Words uses a filtered and labelled subset of it for Lexcalibur
+(nouns, adjectives and base-form verbs; inflected forms, offensive and adult words removed).
+Source: https://github.com/dolph/dictionary (enable1.txt, commit 233d25a)

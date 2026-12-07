@@ -1,0 +1,10 @@
+FrequencyWords (OpenSubtitles 2018)
+
+How often words are used in film and TV subtitles helped decide which Lexcalibur
+words are everyday words (shown to players) and which are rare (accepted on the
+board only), in Turkish and in English.
+
+Source: Hermit Dave, FrequencyWords (github.com/hermitdave/FrequencyWords),
+word frequency lists built from the OpenSubtitles 2018 corpus (opus.nlpl.eu).
+Content licensed under the Creative Commons Attribution-ShareAlike 4.0
+International License (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/
